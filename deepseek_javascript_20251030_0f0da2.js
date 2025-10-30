@@ -4,7 +4,7 @@ const linksData = [
         title: "考勤管理平台",
         url: "https://www.kdocs.cn/l/csah2LUJwzNt",
         description: "考勤管理",
-        icon: "fab fa-github"
+        icon: "fas fa-clipboard-list"
     },
     {
         title: "个人博客",
